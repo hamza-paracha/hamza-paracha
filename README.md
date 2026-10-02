@@ -2,6 +2,12 @@
 
 I build AI systems, security tools, and developer infrastructure.
 
+```bash
+ssh hamzaparacha.me
+```
+
+my portfolio runs in your terminal.
+
 ### work
 
 - **[Warden](https://github.com/hamza-paracha/warden)** — finds vulnerabilities and ships reviewable fixes. **[1,000+ npm downloads](https://www.npmjs.com/package/@devdonzo/warden).**
