@@ -20,7 +20,7 @@ I'm a Data Engineer Intern at **Royal Bank of Canada**, where I build Kafka and 
 
 ## Links
 
-[Portfolio](https://hamzaparacha.me/)
+[Portfolio](https://hamzaparacha.me/) · [LinkedIn](https://www.linkedin.com/in/hamza-p/)
 
 My portfolio also runs in your terminal:
 
