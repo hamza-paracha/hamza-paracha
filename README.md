@@ -1,19 +1,12 @@
 # Hamza Paracha
 
-I'm a Data Engineer Intern at **Royal Bank of Canada**, where I build Kafka and Spark pipelines for treasury reporting.
+systems & data infra. writing rust, breaking storage engines, and optimizing data planes.
 
-- [Icepack](https://github.com/hamza-paracha/icepack) turns database changes into Parquet snapshots in Rust. In a local benchmark, the same query opened 1 file instead of 1,250.
-- [Brightside](https://github.com/hamza-paracha/brightside) is a read-only MCP server that helps students check deadlines, changes, and assignments in D2L Brightspace.
-- [TeslaBot](https://github.com/hamza-paracha/teslabot) is a Tesla Fleet API plugin that 15+ people have used to check vehicle status and plan trips through an AI assistant.
+- [icepack](https://github.com/hamza-paracha/icepack): crash-safe CDC storage engine in Rust. 100k events/sec, copy-on-write merges via embedded DuckDB, 58% less peak memory than Debezium + Iceberg, zero corruption across 8 forced SIGKILLs
+- [teslabot](https://github.com/hamza-paracha/teslabot): Fleet API gateway & MCP server with concurrent request caching and shared session pooling
+- [brightside](https://github.com/hamza-paracha/brightside): read-only MCP daemon for D2L Brightspace course data
 
-I like to contribute to open source.
+contributed to Zed, Vercel/nft, and VS Code.  
+Data Engineer Intern @ Royal Bank of Canada
 
-## Links
-
-[Portfolio](https://hamzaparacha.me/) · [LinkedIn](https://www.linkedin.com/in/hamza-p/)
-
-My portfolio also runs in your terminal:
-
-```sh
-ssh hamzaparacha.me
-```
+`ssh hamzaparacha.me` · [Portfolio](https://hamzaparacha.me) · [LinkedIn](https://linkedin.com/in/hamza-p)
